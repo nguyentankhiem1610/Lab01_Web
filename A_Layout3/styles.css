@@ -1,0 +1,52 @@
+.container {
+  width: 100%;
+}
+.header {
+  background-color: #9cb4e4;
+  width: 100%;
+  height: 50px;
+}
+.banner {
+  background-color: #ff0000;
+  width: 100%;
+  height: 30px;
+}
+
+.main-content {
+  background-color: #0070c0;
+  width: 75%;
+  height: 150px;
+  float: left;
+}
+.sidebar {
+  width: 25%;
+  height: 150px;
+  float: left;
+}
+.sidebar-top {
+  background-color: #fed475;
+  width: 100%;
+  height: 75px;
+}
+.sidebar-bottom {
+  background-color: #7030a0;
+  width: 100%;
+  height: 75px;
+}
+.sidebar-left {
+  background-color: #ffc000;
+  width: 25%;
+  height: 120px;
+  float: left;
+}
+.content-area {
+  background-color: #c6ef89;
+  width: 75%;
+  height: 120px;
+  float: left;
+}
+.footer {
+  background-color: #0070c0;
+  width: 100%;
+  height: 60px;
+}

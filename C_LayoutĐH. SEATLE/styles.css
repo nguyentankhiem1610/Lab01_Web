@@ -1,0 +1,47 @@
+.container {
+  width: 100%;
+}
+.branding {
+  background-color: red;
+  width: 100%;
+  height: 80px;
+}
+.branding-content {
+  background-color: rgb(234, 119, 119);
+  margin: 0px auto;
+  width: 90%;
+  height: 80px;
+}
+.slides {
+  background-color: blue;
+  width: 100%;
+  height: 160px;
+}
+.slide-content {
+  background-color: rgb(72, 72, 248);
+  margin: 0px auto;
+  width: 90%;
+  height: 160px;
+}
+.main {
+  background-color: green;
+  width: 100%;
+  height: 230px;
+}
+.main-content {
+  background-color: rgb(119, 234, 119);
+  margin: 0px auto;
+  width: 90%;
+  height: 230px;
+}
+.footer {
+  background-color: orange;
+  width: 100%;
+  height: 140px;
+}
+.footer-content {
+  background-color: rgb(234, 179, 119);
+  margin: 0px auto;
+  width: 90%;
+  height: 140px;
+}

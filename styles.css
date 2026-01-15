@@ -1,0 +1,375 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+  width: 1000px;
+  margin: 0 auto;
+}
+
+/* ================= HEADER ================= */
+.su-header {
+  width: 100%;
+}
+
+/* ---------- Utility Bar ---------- */
+.utility-bar {
+  background-color: #3f3938;
+  padding: 5px 0;
+}
+
+.utility-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.utility-nav a {
+  color: #fff;
+  font-size: 11px;
+  margin-right: 15px;
+}
+
+.utility-nav a:hover {
+  text-decoration: underline;
+}
+
+.social-links a {
+  width: 18px;
+  height: 18px;
+  background-color: #aa1f24;
+  color: #fff;
+  font-size: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 4px;
+  border-radius: 2px;
+}
+
+/* ---------- Branding ---------- */
+.branding-bar {
+  background-image: url("./images/headerBackground.jpg");
+  background-repeat: repeat-x;
+}
+
+.branding-flex {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-image: url("./images/headerLogo.png");
+  background-repeat: no-repeat;
+  background-position: left center;
+}
+
+.logo {
+  font-size: 0;
+}
+
+.search-container {
+  display: flex;
+}
+
+.search-container input {
+  width: 160px;
+  padding: 4px 8px;
+  font-size: 11px;
+  border: 1px solid #ccc;
+}
+
+.search-container button {
+  padding: 4px 10px;
+  font-size: 11px;
+  background-color: #c4a35a;
+  border: 1px solid #b8954a;
+  cursor: pointer;
+}
+
+/* ---------- Main Nav ---------- */
+.main-nav {
+  background-color: #3f3938;
+}
+
+.main-nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 12px 0;
+}
+
+.main-nav li {
+  margin: 0 12px;
+}
+
+.main-nav a {
+  color: #fff;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.main-nav a:hover {
+  text-decoration: underline;
+}
+
+/* ================= BANNER ================= */
+.banner {
+  background-color: #3f3938;
+}
+
+.imgbanner {
+  width: 1000px;
+  height: 350px;
+  background: url("images/springoncampus.jpg") no-repeat center / cover;
+  margin: 0 auto;
+}
+
+/* ================= MAIN ================= */
+.main {
+  width: 100%;
+  min-height: 800px;
+  background: url("./images/home-audienceAndBoilerplateBackground.jpg") repeat-x
+    top;
+  position: relative;
+}
+.main > * {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* ---------- Images ---------- */
+#image-1 {
+  position: absolute;
+  top: 16px;
+  left: 200px;
+}
+
+#image-2 {
+  position: absolute;
+  top: 30px;
+  left: 170px;
+}
+
+#image-3 {
+  left: 220px;
+}
+#image-4 {
+  left: 440px;
+}
+#image-5 {
+  left: 660px;
+}
+
+#image-3,
+#image-4,
+#image-5 {
+  top: 40px;
+  width: 200px;
+  height: auto;
+}
+
+#student-img {
+  position: absolute;
+  top: 80px;
+  left: 220px;
+  width: 200px;
+}
+
+/* ---------- Audience Tabs ---------- */
+.audience-tabs {
+  position: absolute;
+  top: 40px;
+  left: 0;
+  width: 200px;
+}
+
+.audience-tabs .tab {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  color: #fff;
+  padding: 14px 0;
+  position: relative;
+}
+
+.audience-tabs .tab::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 80%;
+  height: 1px;
+  background-color: #e0d9cc;
+  transform: translateX(-50%);
+}
+
+.audience-tabs .tab:last-child::after {
+  display: none;
+}
+
+.audience-tabs .active {
+  font-weight: bold;
+  margin-top: -5px;
+}
+
+/* ---------- Content Boxes ---------- */
+.box-header {
+  position: absolute;
+  top: 30px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  color: #fff;
+}
+
+/* Headers */
+.box-header-1 {
+  left: 220px;
+}
+.box-header-2 {
+  left: 440px;
+}
+.box-header-3 {
+  left: 660px;
+}
+
+/* Contents */
+.box-content-1 {
+  top: 160px;
+  left: 220px;
+}
+
+.box-content-2 {
+  top: 160px;
+  left: 440px;
+}
+
+.box-content-3 {
+  top: 160px;
+  left: 660px;
+}
+
+.box-content {
+  position: absolute;
+  width: 180px;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.box-content a {
+  color: #8b1c20;
+}
+
+.box-content-3 ul {
+  list-style: none;
+}
+
+.box-content-3 li {
+  border-bottom: 1px solid #e0d9cc;
+  padding: 4px 0;
+}
+
+.box-content-3 li:last-child {
+  border-bottom: none;
+}
+
+.highlight {
+  font-weight: bold;
+}
+
+/* ---------- About ---------- */
+.about-section {
+  position: absolute;
+  top: 430px;
+  left: 0;
+  width: 650px;
+}
+
+.about-section h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.about-section p {
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+#usnwr-img {
+  position: absolute;
+  top: 460px;
+  right: 0;
+  transform: none;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  width: 100%;
+  height: 360px;
+  background-color: #5c1518;
+  position: relative;
+}
+
+.footer-navigation {
+  width: 1000px;
+  margin: 0 auto;
+  padding-top: 20px;
+}
+
+.footer-columns {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 12px;
+}
+
+.footer-column h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 12px;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+.footer-column a {
+  font-size: 10px;
+  color: #d4c4a8;
+  display: block;
+}
+
+.footer-column a:hover {
+  color: #fff;
+}
+
+.footer-uni {
+  width: 1000px;
+  margin: 0 auto;
+  padding-top: 20px;
+}
+
+.footer-info {
+  font-size: 11px;
+  color: #d4c4a8;
+}
+
+.footer-cpright {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 20px;
+  background-image: url("./images/footerCopyrightAndLinksBackground.png");
+  background-repeat: repeat-x;
+  text-align: center;
+  font-size: 10px;
+  color: #fff;
+}
